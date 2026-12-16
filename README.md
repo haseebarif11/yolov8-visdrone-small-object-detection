@@ -24,6 +24,7 @@ GitHub Repository:
 │   ├── evaluate_baseline.py          # Task 1: Baseline yolov8n.pt evaluation on test set
 │   ├── train_finetune.py             # Task 2: Fine-tuning yolov8n.pt on VisDrone train/val
 │   ├── evaluate_compare.py           # Task 3: Fine-tuned evaluation & CSV comparison
+│   ├── evaluate_tiled_ablation.py    # Ablation: 2x2 tiled inference at 640x640
 │   ├── generate_visuals.py           # Task 4: Loss curves, comparison charts & 5 samples
 │   ├── demo_realtime.py              # Task 5: Real-time webcam / video detection demo
 │   └── YOLOv8_VisDrone_Small_Object_Detection.ipynb  # Complete 8-step executed notebook
@@ -110,6 +111,9 @@ Pretrained Weights:
 
 3) Fine-Tuned Evaluation & Comparison CSVs:
      python source_code/evaluate_compare.py
+
+   Optional Small-Object Tiled Inference Ablation (2x2 overlapping tiles @ 640x640):
+     python source_code/evaluate_tiled_ablation.py
 
 4) Generate Loss Curves, Comparison Charts & 5 Sample Detections:
      python source_code/generate_visuals.py

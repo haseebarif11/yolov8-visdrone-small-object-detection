@@ -1,0 +1,95 @@
+{
+  "model_label": "Fine-Tuned YOLOv8n (2x2 Tiled @ 640x640)",
+  "weights": "submission/training_files/best.pt",
+  "num_test_images": 1610,
+  "imgsz": 640,
+  "precision": 0.4221,
+  "recall": 0.3472,
+  "mAP50": 0.3055,
+  "mAP50_95": 0.1738,
+  "e2e_time_ms": 53.39,
+  "fps_e2e": 18.73,
+  "operational_conf_025": {
+    "total_gt_objects": 75102,
+    "total_predictions": 74624,
+    "true_positives_iou50": 37559,
+    "false_positives_iou50": 37065,
+    "precision_025": 0.5033,
+    "recall_025": 0.5001,
+    "small_gt_total": 65647,
+    "small_gt_detected": 29963,
+    "small_object_recall_025": 0.4564
+  },
+  "per_class": {
+    "pedestrian": {
+      "class_id": 0,
+      "precision": 0.4513,
+      "recall": 0.3189,
+      "mAP50": 0.3032,
+      "mAP50_95": 0.1173
+    },
+    "people": {
+      "class_id": 1,
+      "precision": 0.5177,
+      "recall": 0.1204,
+      "mAP50": 0.147,
+      "mAP50_95": 0.0485
+    },
+    "bicycle": {
+      "class_id": 2,
+      "precision": 0.2787,
+      "recall": 0.0645,
+      "mAP50": 0.0658,
+      "mAP50_95": 0.0264
+    },
+    "car": {
+      "class_id": 3,
+      "precision": 0.5958,
+      "recall": 0.7834,
+      "mAP50": 0.7348,
+      "mAP50_95": 0.466
+    },
+    "van": {
+      "class_id": 4,
+      "precision": 0.4088,
+      "recall": 0.403,
+      "mAP50": 0.3069,
+      "mAP50_95": 0.21
+    },
+    "truck": {
+      "class_id": 5,
+      "precision": 0.3569,
+      "recall": 0.4472,
+      "mAP50": 0.3514,
+      "mAP50_95": 0.2226
+    },
+    "tricycle": {
+      "class_id": 6,
+      "precision": 0.2819,
+      "recall": 0.2566,
+      "mAP50": 0.1582,
+      "mAP50_95": 0.0865
+    },
+    "awning-tricycle": {
+      "class_id": 7,
+      "precision": 0.3639,
+      "recall": 0.1619,
+      "mAP50": 0.1515,
+      "mAP50_95": 0.084
+    },
+    "bus": {
+      "class_id": 8,
+      "precision": 0.5079,
+      "recall": 0.5714,
+      "mAP50": 0.5222,
+      "mAP50_95": 0.3538
+    },
+    "motor": {
+      "class_id": 9,
+      "precision": 0.4585,
+      "recall": 0.3449,
+      "mAP50": 0.3136,
+      "mAP50_95": 0.1229
+    }
+  }
+}
