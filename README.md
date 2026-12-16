@@ -1,5 +1,4 @@
 ================================================================================
-AI 375 Computer Vision — Assignment 2
 Small Object Detection Using YOLOv8: Baseline vs. Fine-Tuned Model
 ================================================================================
 
