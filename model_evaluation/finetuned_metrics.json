@@ -1,0 +1,99 @@
+{
+  "model_label": "Fine-Tuned YOLOv8n (VisDrone)",
+  "weights": "runs/detect/work/runs/yolov8n_visdrone_finetune/weights/best.pt",
+  "num_test_images": 1610,
+  "imgsz": 640,
+  "conf_thres_eval": 0.001,
+  "iou_thres_nms": 0.6,
+  "precision": 0.3961,
+  "recall": 0.2639,
+  "mAP50": 0.2254,
+  "mAP50_95": 0.1266,
+  "inference_time_ms": 14.7,
+  "e2e_time_ms": 20.86,
+  "fps_inference": 68.01,
+  "fps_e2e": 47.94,
+  "operational_conf_025": {
+    "total_gt_objects": 75102,
+    "total_predictions": 42126,
+    "true_positives_iou50": 26560,
+    "false_positives_iou50": 15566,
+    "precision_025": 0.6305,
+    "recall_025": 0.3537,
+    "small_gt_total": 65647,
+    "small_gt_detected": 19611,
+    "small_object_recall_025": 0.2987
+  },
+  "per_class": {
+    "pedestrian": {
+      "class_id": 0,
+      "precision": 0.4193,
+      "recall": 0.2188,
+      "mAP50": 0.1961,
+      "mAP50_95": 0.0734
+    },
+    "people": {
+      "class_id": 1,
+      "precision": 0.4465,
+      "recall": 0.0847,
+      "mAP50": 0.0778,
+      "mAP50_95": 0.0264
+    },
+    "bicycle": {
+      "class_id": 2,
+      "precision": 0.1926,
+      "recall": 0.0338,
+      "mAP50": 0.0257,
+      "mAP50_95": 0.009
+    },
+    "car": {
+      "class_id": 3,
+      "precision": 0.5782,
+      "recall": 0.6761,
+      "mAP50": 0.6403,
+      "mAP50_95": 0.3803
+    },
+    "van": {
+      "class_id": 4,
+      "precision": 0.3867,
+      "recall": 0.2828,
+      "mAP50": 0.2013,
+      "mAP50_95": 0.133
+    },
+    "truck": {
+      "class_id": 5,
+      "precision": 0.412,
+      "recall": 0.3328,
+      "mAP50": 0.2733,
+      "mAP50_95": 0.168
+    },
+    "tricycle": {
+      "class_id": 6,
+      "precision": 0.2341,
+      "recall": 0.1585,
+      "mAP50": 0.0894,
+      "mAP50_95": 0.0468
+    },
+    "awning-tricycle": {
+      "class_id": 7,
+      "precision": 0.3364,
+      "recall": 0.1219,
+      "mAP50": 0.0995,
+      "mAP50_95": 0.0571
+    },
+    "bus": {
+      "class_id": 8,
+      "precision": 0.5702,
+      "recall": 0.4789,
+      "mAP50": 0.4525,
+      "mAP50_95": 0.2996
+    },
+    "motor": {
+      "class_id": 9,
+      "precision": 0.3852,
+      "recall": 0.2505,
+      "mAP50": 0.1986,
+      "mAP50_95": 0.0721
+    }
+  }
+}

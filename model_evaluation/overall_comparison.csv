@@ -1,0 +1,10 @@
+Metric,Baseline YOLOv8n,Fine-Tuned YOLOv8n,Absolute Change
+Precision,0.1338,0.3961,0.2623
+Recall,0.0443,0.2639,0.2196
+mAP@0.5,0.0341,0.2254,0.1913
+mAP@0.5:0.95,0.0186,0.1266,0.108
+Inference Time (ms),13.91,14.7,0.79
+FPS (Inference),71.88,68.01,-3.87
+Small Object Recall (@0.25),0.0322,0.2987,0.2665
+Precision (@0.25),0.6478,0.6305,-0.0173
+Recall (@0.25),0.0606,0.3537,0.2931

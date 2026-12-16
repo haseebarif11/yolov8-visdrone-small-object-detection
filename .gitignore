@@ -1,0 +1,6 @@
+datasets/
+runs/
+*.pt
+*.mp4
+__pycache__/
+.ipynb_checkpoints/

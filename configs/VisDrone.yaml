@@ -1,0 +1,21 @@
+# VisDrone2019-DET Dataset Configuration for YOLOv8
+# Dataset Source: https://github.com/VisDrone/VisDrone-Dataset
+# Ultralytics Mirror: https://docs.ultralytics.com/datasets/detect/visdrone
+
+path: datasets/VisDrone
+train: images/train
+val: images/val
+test: images/test
+
+nc: 10
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
