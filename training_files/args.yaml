@@ -1,7 +1,7 @@
 task: detect
 mode: train
 model: yolov8n.pt
-data: VisDrone.yaml
+data: configs/VisDrone.yaml
 epochs: 25
 time: null
 patience: 100
@@ -10,9 +10,9 @@ imgsz: 640
 save: true
 save_period: -1
 cache: false
-device: "0"
+device: '0'
 workers: 0
-project: work/runs
+project: runs/detect
 name: yolov8n_visdrone_finetune
 exist_ok: true
 pretrained: true
@@ -113,4 +113,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: ultralytics-tracker.yaml
-save_dir: C:\Users\dawoo\OneDrive\Desktop\HASEEB INTERN\cv assign 3\runs\detect\work\runs\yolov8n_visdrone_finetune
+save_dir: runs/detect/yolov8n_visdrone_finetune

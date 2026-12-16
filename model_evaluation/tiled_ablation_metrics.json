@@ -1,6 +1,6 @@
 {
   "model_label": "Fine-Tuned YOLOv8n (2x2 Tiled @ 640x640)",
-  "weights": "submission/training_files/best.pt",
+  "weights": "training_files/best.pt",
   "num_test_images": 1610,
   "imgsz": 640,
   "precision": 0.4221,

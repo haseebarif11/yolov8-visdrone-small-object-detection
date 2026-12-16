@@ -1,6 +1,6 @@
 {
   "model_label": "Fine-Tuned YOLOv8n (VisDrone)",
-  "weights": "runs/detect/work/runs/yolov8n_visdrone_finetune/weights/best.pt",
+  "weights": "training_files/best.pt",
   "num_test_images": 1610,
   "imgsz": 640,
   "conf_thres_eval": 0.001,

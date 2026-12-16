@@ -1,8 +1,8 @@
 # Small Object Detection Using YOLOv8 — Baseline vs. Fine-Tuned Model
 
+**Name:** Haseeb Arif | **Roll No:** F2023376334  
 **Course:** AI 375 Computer Vision — Assignment 2  
-**Dataset:** VisDrone2019-DET  
-**Architecture:** YOLOv8n (`640×640`)
+**Dataset:** VisDrone2019-DET | **Architecture:** YOLOv8n (`640×640`)
 
 ---
 
