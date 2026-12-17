@@ -139,7 +139,7 @@ Run all commands from the project root directory:
      python source_code/demo_realtime.py --weights training_files/best.pt --source webcam --duration 18 --show
      ```
    - **Prerecorded Continuous Video Mode:**  
-     Download the external overhead highway traffic sample video ([sample_video.mp4](https://github.com/FarzadNekouee/YOLOv8_Traffic_Density_Estimation/raw/master/sample_video.mp4)) to `work/aerial_traffic_input.mp4`, then run:
+     Run `demo_realtime.py` on a continuous traffic video (e.g., `Screen Recording 2026-12-17 185023.mp4`):
      ```bash
-     python source_code/demo_realtime.py --weights training_files/best.pt --source work/aerial_traffic_input.mp4 --output demo_video/demo_realtime_detection.mp4 --duration 18
+     python source_code/demo_realtime.py --weights training_files/best.pt --source "Screen Recording 2026-12-17 185023.mp4" --output demo_video/demo_realtime_detection.mp4 --duration 20
      ```
